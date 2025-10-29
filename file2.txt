@@ -3,3 +3,5 @@ this is the file2
 =======
 this is file2
 >>>>>>> b2
+
+now this file updated by collaborator
